@@ -1,0 +1,84 @@
+:root {
+  color-scheme: light;
+  font-family: "Times New Roman", serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #1b1b1b;
+  background-color: #f6f2e7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #fff6d8, #f2e7c4);
+}
+
+.page {
+  width: min(92vw, 560px);
+  padding: 2.5rem 2.25rem;
+  border: 1px solid #c6b88b;
+  background: #fff9e6;
+  box-shadow: 0 18px 40px rgba(87, 69, 21, 0.18);
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.scores {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.scores strong {
+  margin-left: 0.35rem;
+  font-size: 1rem;
+}
+
+.controls {
+  display: flex;
+  gap: 0.6rem;
+}
+
+button {
+  border: 1px solid #c6b88b;
+  background: #f7e8bf;
+  color: #2c2514;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #c6b88b;
+  background: #f3ebd2;
+}
